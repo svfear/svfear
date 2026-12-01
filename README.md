@@ -73,11 +73,13 @@
 **ExploitUs** · Offensive Security Engineer Intern · Jul to Aug 2026<br>
 Vulnerability research on web and mobile targets, exploitability validation, and lab specifications for pentest training environments. Two-week Agile sprints, tracked in Taiga.
 
-**Vosyn AI** · GRC Intern · Jun to Sep 2025<br>
-ISO 27001 and NIST alignment, security policy drafting, a WordPress risk assessment with prioritized remediation, internal risk assessments and control reviews.
-
 **HackerOne / Intigriti** · Bug Bounty Hunter · 2019 to present<br>
 Black-box web application testing, CVSS-scored reports with reproduction steps, business impact and remediation advice. Custom Python and Bash tooling for recon.
+
+**Additional experience**
+
+**Vosyn AI** · GRC Intern · Jun to Sep 2025<br>
+ISO 27001 and NIST alignment, security policy drafting, a WordPress risk assessment with prioritized remediation, internal risk assessments and control reviews.
 
 ## Contact
 
