@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <b>Open to junior penetration testing, red team and SOC roles.</b>
+  <b>Open to junior penetration testing and red team roles.</b>
 </p>
 
 <p align="center">
@@ -33,7 +33,6 @@
 - **Both HTB paths completed, exams pending.** Recon through domain compromise: Kerberoasting, AS-REP roasting, Pass-the-Hash, DCSync and Golden Ticket chains.
 - **Offensive security intern at ExploitUs, 2026.** Vulnerability research on web and mobile targets, validation of which findings were genuinely exploitable, and lab specifications used for training environments.
 - **Bug bounty since 2019.** Reports on HackerOne and Intigriti with reproduction steps, CVSS scoring and remediation: injection, XSS, IDOR, SSRF, authentication and access control.
-- **GRC internship at Vosyn AI.** ISO 27001 and NIST work, so findings get written the way compliance teams need to read them.
 
 <div align="center">
 
@@ -82,6 +81,7 @@ Black-box web application testing, CVSS-scored reports with reproduction steps, 
 
 ## Contact
 
-Hiring for a junior pentest, red team or SOC role, or want to compare notes on an Active Directory chain? I answer everything.
+Hiring for a junior penetration testing or red team role, or want to compare notes on an Active Directory chain? I answer everything.
 
 **Email:** [ahmedmahmou5577@gmail.com](mailto:ahmedmahmou5577@gmail.com) · **CV:** [PDF](https://svfear.github.io/cyberseeker/resume.pdf) · **Portfolio:** [svfear.github.io/cyberseeker](https://svfear.github.io/cyberseeker/) · **LinkedIn:** [ahmed-mahmoud-svfear4036742bb](https://www.linkedin.com/in/ahmed-mahmoud-svfear4036742bb)
+
