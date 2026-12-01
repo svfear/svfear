@@ -1,11 +1,11 @@
 <div align="center">
 
-<img src="banner.svg" alt="Ahmed Mahmoud (svfear), junior penetration tester, Alexandria, Egypt" width="100%">
+<img src="banner.svg" alt="Ahmed Mahmoud (svfear), Jr Penetration Tester | Jr Offensive Security Engineer, Alexandria, Egypt" width="100%">
 
 </div>
 
 <p align="center">
-  Junior penetration tester in Alexandria, Egypt. I test web applications, networks and Active Directory,<br>
+  Jr Penetration Tester | Jr Offensive Security Engineer in Alexandria, Egypt. I test web applications, networks and Active Directory,<br>
   prove which findings are actually exploitable, and write them up so they can be fixed.
 </p>
 
