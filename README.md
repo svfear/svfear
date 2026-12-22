@@ -1,6 +1,6 @@
 ### Ahmed Mahmoud · `svfear`
 
-Offensive security in Alexandria, Egypt: web applications, networks and Active Directory. I test the way an attacker would, prove which findings are actually exploitable, and write the path up so a team can fix it.
+Offensive Security Engineer in Alexandria, Egypt: web applications, networks and Active Directory. I test the way an attacker would, prove which findings are actually exploitable, and write the path up so a team can fix it.
 
 [Portfolio](https://svfear.github.io/cyberseeker/) · [Write-ups](https://svfear.github.io/cyberseeker/writeups.html) · [CV](https://svfear.github.io/cyberseeker/resume.pdf) · [Hack The Box](https://profile.hackthebox.com/profile/019c50c2-1b66-726c-9c02-517ea6343702) · [LinkedIn](https://www.linkedin.com/in/ahmed-mahmoud-svfear4036742bb/) · [Email](mailto:ahmedmahmou5577@gmail.com)
 
