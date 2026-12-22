@@ -1,89 +1,48 @@
-<div align="center">
+### Ahmed Mahmoud · `svfear`
 
-<img src="banner.svg" alt="Ahmed Mahmoud (svfear), Jr Penetration Tester | Jr Offensive Security Engineer, Alexandria, Egypt" width="100%">
+Offensive security in Alexandria, Egypt: web applications, networks and Active Directory. I test the way an attacker would, prove which findings are actually exploitable, and write the path up so a team can fix it.
 
-</div>
+[Portfolio](https://svfear.github.io/cyberseeker/) · [Write-ups](https://svfear.github.io/cyberseeker/writeups.html) · [CV](https://svfear.github.io/cyberseeker/resume.pdf) · [Hack The Box](https://profile.hackthebox.com/profile/019c50c2-1b66-726c-9c02-517ea6343702) · [LinkedIn](https://www.linkedin.com/in/ahmed-mahmoud-svfear4036742bb/) · [Email](mailto:ahmedmahmou5577@gmail.com)
 
-<p align="center">
-  Jr Penetration Tester | Jr Offensive Security Engineer in Alexandria, Egypt. I test web applications, networks and Active Directory,<br>
-  prove which findings are actually exploitable, and write them up so they can be fixed.
-</p>
+---
 
-<p align="center">
-  <b>Open to junior penetration testing and red team roles.</b>
-</p>
+**Currently** Associate, TrazTech (contract), in the offensive security practice since December 2026: web, network and Active Directory testing under defined scopes. Before that, an offensive security internship at ExploitUs and a GRC internship at Vosyn AI.
 
-<p align="center">
-  <a href="https://svfear.github.io/cyberseeker/"><img alt="Portfolio" src="https://img.shields.io/badge/PORTFOLIO-OPEN-c0392b?style=for-the-badge&labelColor=0a0a0a"></a>
-  <a href="https://svfear.github.io/cyberseeker/resume.pdf"><img alt="CV, PDF" src="https://img.shields.io/badge/CV-PDF-c0392b?style=for-the-badge&labelColor=0a0a0a"></a>
-  <a href="https://profile.hackthebox.com/profile/019c50c2-1b66-726c-9c02-517ea6343702"><img alt="Hack The Box profile" src="https://img.shields.io/badge/HTB-PROFILE-c0392b?style=for-the-badge&labelColor=0a0a0a"></a>
-  <a href="https://www.linkedin.com/in/ahmed-mahmoud-svfear4036742bb"><img alt="LinkedIn" src="https://img.shields.io/badge/LINKEDIN-CONNECT-c0392b?style=for-the-badge&labelColor=0a0a0a"></a>
-  <a href="mailto:ahmedmahmou5577@gmail.com"><img alt="Email" src="https://img.shields.io/badge/EMAIL-WRITE-c0392b?style=for-the-badge&labelColor=0a0a0a"></a>
-</p>
+**Open to** penetration testing and offensive security roles.
 
-<div align="center">
+## Proof, not adjectives
 
-<img src="proof.svg" alt="HTB level 61 and Master rank, 18 machines completed, 250+ CPTS and CWES lab targets, bug bounty since 2019" width="100%">
+Each line below is a link to the thing itself, and lab work is labelled as lab work.
 
-</div>
-
-## Track record
-
-- **Hack The Box Master, level 61.** 18 machines completed, from easy boxes up to a hard-rated one, plus 250+ lab targets across the CPTS and CWES paths.
-- **Both HTB paths completed, exams pending.** Recon through domain compromise: Kerberoasting, AS-REP roasting, Pass-the-Hash, DCSync and Golden Ticket chains.
-- **Offensive security intern at ExploitUs, 2026.** Vulnerability research on web and mobile targets, validation of which findings were genuinely exploitable, and lab specifications used for training environments.
-- **Bug bounty since 2019.** Reports on HackerOne and Intigriti with reproduction steps, CVSS scoring and remediation: injection, XSS, IDOR, SSRF, authentication and access control.
-
-<div align="center">
-
-<img src="htb.svg" alt="Hack The Box Master rank card: level 61, 18 machines completed, 250+ lab targets, one hard machine (Eureka)" width="100%">
-
-</div>
-
-## Tools I work with
-
-| | |
-| --- | --- |
-| **Web application** | Burp Suite, OWASP ZAP, SQLMap, ffuf, Gobuster, Wfuzz, WPScan, Commix, Nikto |
-| **Network and AD** | Nmap, Wireshark, BloodHound, Impacket, CrackMapExec, Responder, Mimikatz, Evil-WinRM, Enum4linux, rpcclient, smbclient |
-| **Exploitation** | Metasploit, msfvenom, SearchSploit, Hydra, John the Ripper, Hashcat |
-| **Recon and OSINT** | Amass, Subfinder, theHarvester, Shodan, Maltego, DNSrecon, Recon-ng, crt.sh |
-| **Mobile** | Android testing, MobSF, Frida, APK reverse engineering |
-| **Scripting and method** | Python, Bash, PowerShell, OWASP Top 10, MITRE ATT&CK, PTES, NIST SP 800-115 |
-
-## Selected work
-
-| Project | What it is |
-| --- | --- |
-| **[NetProbe](https://github.com/svfear/NetProbe)** | Async modular port scanner in Python: TCP connect and SYN scans, UDP, multi-stage service and version detection, TLS certificate inspection, adaptive timing with rate limiting, export to table, JSON, CSV or HTML. Written to understand what Nmap does under the hood. |
-| **[cyberseeker](https://github.com/svfear/cyberseeker)** | The portfolio site. Write-ups, HTB lab notes, methodology and projects: [svfear.github.io/cyberseeker](https://svfear.github.io/cyberseeker/) |
-| **[web-pentest-methodology](https://github.com/svfear/web-pentest-methodology)** | Reusable web testing checklist covering recon, enumeration, exploitation and post-exploitation, with tool references, OWASP Top 10 techniques and remediation notes. |
-| **[OWASP-Web-Checklist](https://github.com/svfear/OWASP-Web-Checklist)** | OWASP web application security testing checklist. |
+- **[NetProbe](https://github.com/svfear/NetProbe)**, an async port scanner on PyPI: `pip install netprobe-scanner`. TCP connect, SYN and UDP scans, four-stage service detection, TLS inspection, adaptive timeouts, four report formats, tests in CI, and a benchmark that says where it loses to nmap. Written to find out what happens between the probe and the verdict.
+- **[Administrator](https://svfear.github.io/cyberseeker/administrator-htb-writeup.html)**, an HTB medium Windows machine: ACL abuse to DCSync, an offline-cracked password vault, a targeted kerberoast, and one supplied user taken to full domain compromise, command log kept.
+- **[Intent Attack Surface](https://svfear.github.io/cyberseeker/intent-attack-surface-writeup.html)**, seventeen Hextree Android labs on exported components, implicit intents and PendingIntents, including four places my own notes were wrong and the decompiled code corrected them.
+- **[web-pentest-methodology](https://github.com/svfear/web-pentest-methodology)**, the checklist I work from, and the [six-step method](https://svfear.github.io/cyberseeker/web-pen-methedology.html) behind the write-ups: scope, enumeration, surface analysis, validation, reporting, retesting.
 
 ## Write-ups
 
-- [Web penetration testing methodology](https://svfear.github.io/cyberseeker/web-pen-methedology.html): subdomains, ports, live hosts, directories, Nuclei, JS analysis, parameter discovery.
-- [HTB Academy, hard: Footprinting Lab](https://svfear.github.io/cyberseeker/htb-footprinting-lab-hard.html): SNMP enumeration through IMAP to SSH access and database enumeration.
-- [HTB Academy, medium: Footprinting Lab](https://svfear.github.io/cyberseeker/htb-footprinting-lab-medium.html): exposed NFS share, credential leak, SMB lateral movement, database pillage.
-- [Information Gathering (Web Edition) skills assessment](https://svfear.github.io/cyberseeker/information-gathering-web-skill-assessment.html): scoping, WHOIS, technology fingerprinting, vhost discovery, crawling.
-- [TryHackMe: CowBoyHacker](https://svfear.github.io/cyberseeker/cowboyhacker.html): Nmap, anonymous FTP, Hydra SSH brute force, privilege escalation to root.
+Lab work, labelled as lab work. Each one keeps the findings table, the command log, the attempts that failed and what I took away.
 
-## Experience
+- **[SmartHire](https://svfear.github.io/cyberseeker/smarthire-htb-writeup.html)**, HTB medium Linux: vhost discovery, default MLflow credentials, CVE-2024-37054, a sudo misconfiguration.
+- **[Variatype](https://svfear.github.io/cyberseeker/variatype-htb-writeup.html)**, HTB medium Linux: exposed git history, a ZIP filename injection, a sudo script.
+- **[Cat](https://svfear.github.io/cyberseeker/cat-htb-writeup.html)**, HTB medium Linux: exposed `.git`, SQLite injection, stored XSS in a local Gitea.
+- **[Footprinting, hard](https://svfear.github.io/cyberseeker/htb-footprinting-lab-hard.html)**, HTB Academy: SNMP to IMAP to SSH to the database.
 
-**ExploitUs** · Offensive Security Engineer Intern · Jul to Aug 2026<br>
-Vulnerability research on web and mobile targets, exploitability validation, and lab specifications for pentest training environments. Two-week Agile sprints, tracked in Taiga.
+[All write-ups](https://svfear.github.io/cyberseeker/writeups.html)
 
-**HackerOne / Intigriti** · Bug Bounty Hunter · 2019 to present<br>
-Black-box web application testing, CVSS-scored reports with reproduction steps, business impact and remediation advice. Custom Python and Bash tooling for recon.
+## Credentials
 
-**Additional experience**
+Hack The Box **Master rank, level 61**, 18 machines ([profile](https://profile.hackthebox.com/profile/019c50c2-1b66-726c-9c02-517ea6343702)). Completed the HTB Academy **CPTS** and **CWES** paths ([CPTS badge](https://academy.hackthebox.com/achievement/badge/2edb4795-49fc-11f1-82d1-bea50ffe6cb4), [CWES path](https://academy.hackthebox.com/preview/certifications/htb-certified-web-exploitation-specialist)). Neither exam sat yet, so neither is a certification. HTB modules: [Active Directory Enumeration & Attacks](https://academy.hackthebox.com/achievement/badge/a4d42e8c-45f6-11f1-9254-bea50ffe6cb4), [Attacking Enterprise Networks](https://academy.hackthebox.com/achievement/badge/2ecff830-49fc-11f1-82d1-bea50ffe6cb4), [Attacking Common Applications](https://academy.hackthebox.com/achievement/badge/d0cf4ec1-49e7-11f1-82d1-bea50ffe6cb4), [Android Fundamentals](https://academy.hackthebox.com/achievement/badge/e5cb67c8-f822-11f1-8591-0affe7dfeb45).
 
-**Vosyn AI** · GRC Intern · Jun to Sep 2025<br>
-ISO 27001 and NIST alignment, security policy drafting, a WordPress risk assessment with prioritized remediation, internal risk assessments and control reviews.
+## Tools
+
+- **Web and API** Burp Suite, ffuf, Feroxbuster, Gobuster, Subfinder, httpx, Amass, Katana, Arjun, SQLMap, Nuclei, WPScan, git-dumper
+- **Network and AD** Nmap, NetExec, Impacket, BloodHound, PowerView, Evil-WinRM, smbclient, snmpwalk, Wireshark, Hashcat, John, Hydra
+- **Android** JADX, APKTool, MobSF, ADB
+- **Reporting** Python, Bash, PowerShell; Obsidian to capture, SysReptor for the deliverable
 
 ## Contact
 
-Hiring for a junior penetration testing or red team role, or want to compare notes on an Active Directory chain? I answer everything.
+[ahmedmahmou5577@gmail.com](mailto:ahmedmahmou5577@gmail.com) · [Portfolio](https://svfear.github.io/cyberseeker/) · [CV](https://svfear.github.io/cyberseeker/resume.pdf)
 
-**Email:** [ahmedmahmou5577@gmail.com](mailto:ahmedmahmou5577@gmail.com) · **CV:** [PDF](https://svfear.github.io/cyberseeker/resume.pdf) · **Portfolio:** [svfear.github.io/cyberseeker](https://svfear.github.io/cyberseeker/) · **LinkedIn:** [ahmed-mahmoud-svfear4036742bb](https://www.linkedin.com/in/ahmed-mahmoud-svfear4036742bb)
-
+If your team is hiring, or an engagement needs another pair of hands, I would like to hear from you.
