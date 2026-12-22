@@ -1,6 +1,9 @@
-### Ahmed Mahmoud · `svfear`
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <img src="assets/banner-light.svg" width="100%" alt="Ahmed Mahmoud, Offensive Security Engineer in Alexandria, Egypt: web applications, networks and Active Directory">
+</picture>
 
-Offensive Security Engineer in Alexandria, Egypt: web applications, networks and Active Directory. I test the way an attacker would, prove which findings are actually exploitable, and write the path up so a team can fix it.
+I test the way an attacker would, prove which findings are actually exploitable, and write the path up so a team can fix it.
 
 [Portfolio](https://svfear.github.io/cyberseeker/) · [Write-ups](https://svfear.github.io/cyberseeker/writeups.html) · [CV](https://svfear.github.io/cyberseeker/resume.pdf) · [Hack The Box](https://profile.hackthebox.com/profile/019c50c2-1b66-726c-9c02-517ea6343702) · [LinkedIn](https://www.linkedin.com/in/ahmed-mahmoud-svfear4036742bb/) · [Email](mailto:ahmedmahmou5577@gmail.com)
 
@@ -13,6 +16,11 @@ Offensive Security Engineer in Alexandria, Egypt: web applications, networks and
 ## Proof, not adjectives
 
 Each line below is a link to the thing itself, and lab work is labelled as lab work.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/strip-dark.svg">
+  <img src="assets/strip-light.svg" width="100%" alt="28 Hextree Android labs, 18 Hack The Box machines at Master rank, NetProbe released on PyPI">
+</picture>
 
 - **[NetProbe](https://github.com/svfear/NetProbe)**, an async port scanner on PyPI: `pip install netprobe-scanner`. TCP connect, SYN and UDP scans, four-stage service detection, TLS inspection, adaptive timeouts, four report formats, tests in CI, and a benchmark that says where it loses to nmap. Written to find out what happens between the probe and the verdict.
 - **[Administrator](https://svfear.github.io/cyberseeker/administrator-htb-writeup.html)**, an HTB medium Windows machine: ACL abuse to DCSync, an offline-cracked password vault, a targeted kerberoast, and one supplied user taken to full domain compromise, command log kept.
